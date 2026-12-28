@@ -1,0 +1,7 @@
+map_name,complexity,grid_shape,obstacle_ratio,algorithm,n_seeds,success_rate,length_mean,length_std,smoothness_mean,smoothness_std,waypoints_mean,elapsed_ms_mean,elapsed_ms_std
+map1_sparse_blocks,low,30x30,0.1200,A*,10,1.0000,40.627417,0.000000,5.497787,0.000000,35.00,0.5717,0.0560
+map1_sparse_blocks,low,30x30,0.1200,RRT*,10,1.0000,37.254682,0.038290,0.653802,0.010821,3.70,264.8850,73.9837
+map2_slalom_baffles,medium,35x35,0.1388,A*,10,1.0000,73.941125,0.000000,7.853982,0.000000,65.00,3.3976,0.5807
+map2_slalom_baffles,medium,35x35,0.1388,RRT*,10,1.0000,67.832434,0.169002,5.142896,0.060452,9.20,413.4768,14.8982
+map3_chamber_labyrinth,high,40x40,0.1819,A*,10,1.0000,124.911688,0.000000,18.064158,0.000000,111.00,5.0311,0.4040
+map3_chamber_labyrinth,high,40x40,0.1819,RRT*,10,1.0000,114.900674,0.366965,12.049603,0.240376,22.00,535.9883,31.8773

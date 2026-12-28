@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "algo-core-kit"
+version = "0.1.0"
+description = "Unified Python core algorithms for 2D grid path planning (A*, RRT*) and black-box optimization (SA, PSO) with automated benchmarking."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Far", email = "wycjyfsy888@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.urls]
+Homepage = "https://github.com/wycjyfsy888-stack/algo-core-kit"
+Repository = "https://github.com/wycjyfsy888-stack/algo-core-kit"
+Issues = "https://github.com/wycjyfsy888-stack/algo-core-kit/issues"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["planning*", "optimization*", "benchmarks*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = [
+    "error",
+]
