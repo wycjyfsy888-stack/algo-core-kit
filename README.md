@@ -1,5 +1,10 @@
 # algo-core-kit
 
+[![CI](https://github.com/wycjyfsy888-stack/algo-core-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/wycjyfsy888-stack/algo-core-kit/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/badge/Release-v0.1.0-1B365D?style=flat-square)](https://github.com/wycjyfsy888-stack/algo-core-kit/releases)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-00A087?style=flat-square)](LICENSE)
+
 接口统一、零外部重依赖（仅依赖 `numpy`）、自带多随机种子基准评测与严格 `pytest` 验证的 Python 核心算法库，涵盖二维栅格路径规划（`A*`、`RRT*`）与连续黑盒优化（`SA`、`PSO`）。
 
 ## 目录结构
